@@ -40,6 +40,8 @@ dimensions, and synthesizes **subtractive, rigor-preserving fixes**.
 
 ## Limitations
 
+<img align="right" src="assets/ux-theorist.jpg" alt="Minimalist illustration with the caption: 'I am something of a UX/UI theorist myself'" width="33%">
+
 > [!IMPORTANT]
 > **`learner-lens` is not a substitute for testing with real learners, real assistive-technology users, or classroom observation.** Simulated personas cannot reproduce the lived accessibility barriers, emotional responses, or unexpected workarounds of actual students.
 
@@ -48,6 +50,8 @@ walkthrough that catches layout cutoffs, cognitive load walls, inconsistent
 terminology, and safety traps before students hit them—so scarce time with real
 learners goes toward deeper instructional questions rather than preventable
 friction.
+
+<br clear="right">
 
 ## The six assessing student personas
 
@@ -178,7 +182,8 @@ so `learner-lens/SKILL.md` is discovered alongside `./references/`.
 learner-lens/
 ├── SKILL.md                      # Skill entry point, workflow, modes, output contract
 ├── assets/
-│   └── learner-lens-icon.png     # Repository icon
+│   ├── learner-lens-icon.png     # Repository icon
+│   └── ux-theorist.jpg           # Limitations illustration
 ├── references/
 │   ├── personas.md               # Six orthogonal student personas + panel & context rules
 │   ├── heuristics.md             # Six heuristic families, Reduce-Before-Add ladder, Rigor Veto
