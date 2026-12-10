@@ -1,18 +1,37 @@
-<p align="center">
-  <img src="assets/learner-lens-icon.png" alt="Learner Lens mascot — a friendly magnifying glass holding an open book" width="200">
-</p>
-
 # Learner Lens
+
+<img align="right" src="assets/learner-lens-icon.png" alt="Learner Lens mascot — a friendly magnifying glass holding an open book" width="180">
 
 An open, harness-agnostic Agent Skill for auditing interactive educational
 tools, simulations, and instructional artefacts through simulated student
 personas and inclusive-reduction pedagogy heuristics.
 
-Readability formulas such as Flesch-Kincaid penalize authentic disciplinary
-vocabulary while missing dense visual layouts. Automated ADA / WCAG scanners
-verify DOM contrast and ARIA attributes while passing pages that separate a
-control from its visual output by 1,500 pixels of scrolling or hide a primary
-button below the fold on a student laptop.
+Inclusive reduction pedagogy is basically the final form of a synthesis of two
+distinct perspectives that arguably require equal consideration:
+
+- Inclusive pedagogy which I was initially introduced to by a colleague Camille
+  Freeman during an internal pedagogy club reading of
+  [*Teaching to Transgress*](https://doi.org/10.4324/9780203700280) by
+  [bell hooks](https://en.wikipedia.org/wiki/Bell_hooks) (1994) at MUIH, now the
+  [School of Integrative Health](https://ndm.edu/academics/school-of-integrative-health/)
+  at Notre Dame of Maryland University.
+- Curriculum (*cognitive load*) Reduction was a concept I was introduced to
+  oddly by reading [David Graeber](https://en.wikipedia.org/wiki/David_Graeber),
+  it's also something I have strong opinions on but the consensus on this as a
+  measurement largely arises from the work of Sweller et al. (1998; cf. Paas,
+  1992). There is a whole rich history of approaches to pedagogy that I think
+  are critical in this era, with our challenges as educators and learners, being
+  a part of this era I will leave further discussion of that to the reader and
+  their agents.
+
+Surface readability formulas such as Flesch-Kincaid (Kincaid et al., 1975)
+penalize authentic multisyllabic disciplinary vocabulary while missing discourse
+coherence and dense visual layouts (Bailin & Grafstein, 2001; Redish, 2000).
+Automated WCAG accessibility checkers verify programmatic DOM rules such as
+color contrast and ARIA attributes (World Wide Web Consortium [W3C], 2024a,
+2024b), yet pass interfaces that separate a control from its visual output by
+1,500 pixels of scrolling or clip a primary button below the fold on a student
+laptop.
 
 `learner-lens` fills the gap between code review and real student testing: it
 runs an evidence-first walkthrough from a compact set of realistic learner
@@ -60,16 +79,22 @@ the six structural stress profiles.
 
 ## Inclusive reduction heuristics
 
-Every observed finding maps onto six dimensions grounded in open learning
-science and HCI (Sweller Cognitive Load Theory, Mayer Multimedia Learning, CAST
-UDL 3.0, Knowles Andragogy, Norman/Nielsen Interaction Design, Plain-Language
-Disciplinary Literacy, and WCAG 2.2 AA):
+Every observed finding maps onto six dimensions grounded in established
+learning science, human–computer interaction (HCI), and public accessibility
+frameworks—Cognitive Load Theory (Sweller, 1988; Sweller et al., 1998), the
+Cognitive Theory of Multimedia Learning (Mayer, 2020), Universal Design for
+Learning Guidelines 3.0 (CAST, 2024), andragogy (Knowles et al., 2020),
+human-centered interaction design and progressive disclosure (Carroll &
+Carrithers, 1984; Nielsen, 2006, 2024; Norman, 2013), plain-language design
+paired with disciplinary literacy (International Organization for
+Standardization [ISO], 2023; Shanahan & Shanahan, 2008, 2012), and WCAG 2.2
+Level AA (W3C, 2024b)—translated into pragmatic `learner-lens` audit pass bars:
 
-| Code | Dimension | Pass bar |
+| Code | Dimension | Audit pass bar |
 |---|---|---|
-| `CL` | **Cognitive Load & Progressive Disclosure** | 3-5 primary levers visible; advanced controls tucked into 1-click disclosures without deleting capability |
+| `CL` | **Cognitive Load & Progressive Disclosure** | 3–5 primary levers visible; advanced controls tucked into 1-click disclosures without deleting capability |
 | `SC` | **Sightline, Contiguity & Feedback** | Controls and live consequences share a viewport; no silent cross-tab dependencies |
-| `OR` | **Orientation & Multi-Session Continuity** | Visit 1 offers a <30s mental model before config flags; Visit 2+ resumes where the learner left off |
+| `OR` | **Orientation & Multi-Session Continuity** | Visit 1 offers a quick (<30s) mental model before config flags; Visit 2+ resumes where the learner left off |
 | `LG` | **Linguistic Precision** | Keep authentic domain vocabulary and gloss it inline; one canonical name per concept; actionable errors (*what + why + next step*) |
 | `AF` | **Affective Safety & Adult Agency** | Confirm irreversible actions; clean reset/sandbox path; honest readiness cues; adult tone |
 | `AX` | **Structural & Perceptual Accessibility** | Keyboard parity on custom widgets, non-color redundancy, `prefers-reduced-motion`, unclipped primary actions at desktop, laptop, and split-screen widths |
@@ -79,7 +104,7 @@ boxes, fixes pass through two gates:
 
 1. **Reduce Before You Add ladder:** `1. Remove` -> `2. Layer` ->
    `3. Clarify inline` -> `4. Guard` -> `5. Add` (last resort), converging
-   overlapping symptoms into shared curb-cut changes.
+   overlapping symptoms into shared curb-cut changes (Blackwell, 2017).
 2. **Rigor Veto (`#6 Capable Skeptic`):** Reject any fix that lowers the
    learning objective, strips authentic disciplinary vocabulary, locks
    iterative work into a linear wizard, or talks down to adult learners.
@@ -136,12 +161,16 @@ so `learner-lens/SKILL.md` is discovered alongside `./references/`.
   > Run `learner-lens` on `week-03-lab-handout.md` (full panel). Do not edit the
   > file yet—audit and propose inclusive reductions first.
 
-## What this is and is not
+## Limitations
 
-`learner-lens` runs fast, structured, evidence-grounded walkthroughs that catch
-layout cutoffs, cognitive load walls, inconsistent terminology, and safety
-traps before students hit them. It is **not** a substitute for testing with
-real learners, real screen-reader users, or classroom observation.
+> [!IMPORTANT]
+> **`learner-lens` is not a substitute for testing with real learners, real assistive-technology users, or classroom observation.** Simulated personas cannot reproduce the lived accessibility barriers, emotional responses, or unexpected workarounds of actual students.
+
+What `learner-lens` *is*: a fast, structured, evidence-grounded pre-flight
+walkthrough that catches layout cutoffs, cognitive load walls, inconsistent
+terminology, and safety traps before students hit them—so scarce time with real
+learners goes toward deeper instructional questions rather than preventable
+friction.
 
 ## Repository layout
 
@@ -158,11 +187,54 @@ learner-lens/
 └── LICENSE
 ```
 
+## References
+
+Bailin, A., & Grafstein, A. (2001). The linguistic assumptions underlying readability formulae: A critique. *Language & Communication*, *21*(3), 285–301. https://doi.org/10.1016/S0271-5309(01)00005-2
+
+Blackwell, A. G. (2017). The curb-cut effect. *Stanford Social Innovation Review*, *15*(1), 28–33. https://doi.org/10.48558/YVMS-CC96
+
+Carroll, J. M., & Carrithers, C. (1984). Training wheels in a user interface. *Communications of the ACM*, *27*(8), 800–806. https://doi.org/10.1145/358198.358218
+
+CAST. (2024). *Universal design for learning guidelines version 3.0*. https://udlguidelines.cast.org/
+
+hooks, b. (1994). *Teaching to transgress: Education as the practice of freedom*. Routledge. https://doi.org/10.4324/9780203700280
+
+International Organization for Standardization. (2023). *Plain language—Part 1: Governing principles and guidelines* (ISO Standard No. 24495-1:2023). https://www.iso.org/standard/78907.html
+
+Kincaid, J. P., Fishburne, R. P., Jr., Rogers, R. L., & Chissom, B. S. (1975). *Derivation of new readability formulas (Automated Readability Index, Fog Count and Flesch Reading Ease Formula) for Navy enlisted personnel* (Research Branch Report 8-75). Chief of Naval Technical Training. https://eric.ed.gov/?id=ED108134
+
+Knowles, M. S., Holton, E. F., III, Swanson, R. A., & Robinson, P. A. (2020). *The adult learner: The definitive classic in adult education and human resource development* (9th ed.). Routledge. https://doi.org/10.4324/9780429299612
+
+Mayer, R. E. (2020). *Multimedia learning* (3rd ed.). Cambridge University Press. https://doi.org/10.1017/9781316941355
+
+Nielsen, J. (2006, December 3). *Progressive disclosure*. Nielsen Norman Group. https://www.nngroup.com/articles/progressive-disclosure/
+
+Nielsen, J. (2024, January 30). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+Norman, D. A. (2013). *The design of everyday things* (Rev. and expanded ed.). Basic Books.
+
+Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-solving skills in statistics: A cognitive-load approach. *Journal of Educational Psychology*, *84*(4), 429–434. https://doi.org/10.1037/0022-0663.84.4.429
+
+Redish, J. C. (2000). Readability formulas have even more limitations than Klare discusses. *ACM Journal of Computer Documentation*, *24*(3), 132–137. https://doi.org/10.1145/344599.344637
+
+Shanahan, T., & Shanahan, C. R. (2008). Teaching disciplinary literacy to adolescents: Rethinking content-area literacy. *Harvard Educational Review*, *78*(1), 40–59. https://doi.org/10.17763/haer.78.1.v62444321p602101
+
+Shanahan, T., & Shanahan, C. R. (2012). What is disciplinary literacy and why does it matter? *Topics in Language Disorders*, *32*(1), 7–18. https://doi.org/10.1097/TLD.0b013e318244557a
+
+Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. *Cognitive Science*, *12*(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4
+
+Sweller, J., van Merriënboer, J. J. G., & Paas, F. G. W. C. (1998). Cognitive architecture and instructional design. *Educational Psychology Review*, *10*(3), 251–296. https://doi.org/10.1023/A:1022193728205
+
+World Wide Web Consortium. (2024a, May 13). *Selecting web accessibility evaluation tools*. Web Accessibility Initiative. https://www.w3.org/WAI/test-evaluate/tools/selecting/
+
+World Wide Web Consortium. (2024b, December 12). *Web content accessibility guidelines (WCAG) 2.2* (W3C Recommendation). https://www.w3.org/TR/WCAG22/
+
 ## Acknowledgments
 
-Developed with gratitude to the **School of Integrative Herbalism (SOIH)** and
-**Notre Dame of Maryland University (NDMU)** for the faculty scholarship time
-that supported this work. The skill itself is general-purpose and carries no
+Developed with gratitude to the
+[**School of Integrative Health**](https://ndm.edu/academics/school-of-integrative-health/)
+at **Notre Dame of Maryland University** for the faculty scholarship time that
+supported this work. The skill itself is general-purpose and carries no
 institutional content, proprietary rubrics, or platform dependencies.
 
 ## License

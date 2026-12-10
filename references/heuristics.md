@@ -6,10 +6,11 @@ Standard compliance checks catch only two narrow slices of learner friction:
   sentence length. They penalize legitimate disciplinary vocabulary (such as
   *chromatography* or *epimerization*) while giving passing scores to hollow
   prose and 30-input form walls.
-- **Automated ADA / WCAG scanners** verify DOM contrast and ARIA attributes. A
-  page can score 100% on automated checks and still separate a control from its
-  chart by 1,500 pixels of scrolling, slice a pinned primary button off the
-  bottom of a laptop screen, or trap a learner in an unguided empty tab.
+- **Automated WCAG / accessibility checkers** verify programmatic DOM contrast
+  and ARIA attributes. A page can pass automated checks and still separate a
+  control from its chart by 1,500 pixels of scrolling, slice a pinned primary
+  button off the bottom of a laptop screen, or trap a learner in an unguided
+  empty tab.
 
 Inclusive reduction pairs six pedagogical and interaction dimensions with a
 subtractive design discipline and an explicit rigor check.
@@ -20,9 +21,9 @@ subtractive design discipline and an explicit rigor check.
 
 ### `CL` — Cognitive Load and Progressive Disclosure
 
-- **Grounding:** Cognitive Load Theory (Sweller: separate intrinsic task
-  complexity from extraneous interface noise); progressive disclosure (Norman,
-  Rams).
+- **Grounding:** Cognitive Load Theory (Sweller, 1988; Sweller et al., 1998:
+  separate intrinsic task complexity from extraneous interface noise);
+  progressive disclosure (Carroll & Carrithers, 1984; Nielsen, 2006).
 - **Pass criteria:**
   - The primary workspace surfaces the 3-5 core levers needed for the current
     task at clear visual prominence.
@@ -39,8 +40,8 @@ subtractive design discipline and an explicit rigor check.
 
 ### `SC` — Sightline, Contiguity, and Feedback
 
-- **Grounding:** Multimedia Spatial and Temporal Contiguity (Mayer); Gulfs of
-  Execution and Evaluation (Norman).
+- **Grounding:** Multimedia Spatial and Temporal Contiguity (Mayer, 2020);
+  Gulfs of Execution and Evaluation, signifiers, and feedback (Norman, 2013).
 - **Pass criteria:**
   - Adjusting a primary lever displays its visual or textual consequence in the
     same viewport without vertical scroll ping-pong.
@@ -57,8 +58,8 @@ subtractive design discipline and an explicit rigor check.
 
 ### `OR` — Orientation and Multi-Session Continuity
 
-- **Grounding:** Pre-training Principle (Mayer); Andragogy and episodic adult
-  study (Knowles).
+- **Grounding:** Pre-training Principle (Mayer, 2020); andragogy (Knowles
+  et al., 2020) applied to episodic adult study.
 - **Pass criteria:**
   - **Visit 1:** Leads with a concrete, human-stakes question and a 30-second
     mental model (ideally a small interactive preview) before demanding
@@ -77,8 +78,9 @@ subtractive design discipline and an explicit rigor check.
 
 ### `LG` — Linguistic Precision (Disciplinary Literacy)
 
-- **Grounding:** Plain-language instructional design paired with disciplinary
-  literacy and EAL inclusion.
+- **Grounding:** Plain-language design (ISO 24495-1:2023) paired with
+  disciplinary literacy (Shanahan & Shanahan, 2008, 2012), usability error
+  guidance (Nielsen, 2024), and EAL inclusion.
 - **Pass criteria:**
   - Authentic domain terms stay intact and carry a 1-click or inline
     plain-language gloss where learners first encounter them.
@@ -97,8 +99,9 @@ subtractive design discipline and an explicit rigor check.
 
 ### `AF` — Affective Safety and Adult Agency
 
-- **Grounding:** CAST UDL 3.0 Engagement (sustaining effort, welcoming
-  interests, safe inquiry); adult self-efficacy.
+- **Grounding:** CAST UDL Guidelines 3.0 Engagement (CAST, 2024: welcoming
+  interests and identities, sustaining effort, emotional capacity); user control
+  and error prevention (Nielsen, 2024); adult self-efficacy.
 - **Pass criteria:**
   - Irreversible actions (revealing solutions, locking graded flags, discarding
     notebooks) require a clear confirmation stating the exact consequence.
@@ -117,8 +120,8 @@ subtractive design discipline and an explicit rigor check.
 
 ### `AX` — Structural and Perceptual Accessibility
 
-- **Grounding:** WCAG 2.2 AA as a baseline, extended to real keyboard
-  operability, custom widget parity, and split-screen resilience.
+- **Grounding:** WCAG 2.2 Level AA (W3C, 2024b) as a baseline, extended to real
+  keyboard operability, custom widget parity, and split-screen resilience.
 - **Pass criteria:**
   - Every custom control (sliders, knobs, canvas/SVG tools, hover popovers) has
     an equal keyboard and screen-reader path with visible focus indicators.
@@ -140,9 +143,10 @@ subtractive design discipline and an explicit rigor check.
 
 ## Curb-Cut Convergence
 
-When multiple personas surface friction in the same region, **do not write six
-separate fixes.** Cluster findings by root cause and identify single structural
-changes that unlock multiple learners simultaneously.
+Drawing on the curb-cut effect (Blackwell, 2017), when multiple personas surface
+friction in the same region, **do not write six separate fixes.** Cluster
+findings by root cause and identify single structural changes that unlock
+multiple learners simultaneously.
 
 Example:
 - *Symptoms:* Split-Screen Skimmer sees the hero chart sliced in half;
