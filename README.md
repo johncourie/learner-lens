@@ -38,6 +38,17 @@ runs an evidence-first walkthrough from a compact set of realistic learner
 constraint profiles, maps friction onto six learning-science and HCI
 dimensions, and synthesizes **subtractive, rigor-preserving fixes**.
 
+## Limitations
+
+> [!IMPORTANT]
+> **`learner-lens` is not a substitute for testing with real learners, real assistive-technology users, or classroom observation.** Simulated personas cannot reproduce the lived accessibility barriers, emotional responses, or unexpected workarounds of actual students.
+
+What `learner-lens` *is*: a fast, structured, evidence-grounded pre-flight
+walkthrough that catches layout cutoffs, cognitive load walls, inconsistent
+terminology, and safety traps before students hit them—so scarce time with real
+learners goes toward deeper instructional questions rather than preventable
+friction.
+
 ## The six assessing student personas
 
 Every persona is a **situated constraint profile**, never a demographic
@@ -160,17 +171,6 @@ so `learner-lens/SKILL.md` is discovered alongside `./references/`.
 - **Static course artefact review:**
   > Run `learner-lens` on `week-03-lab-handout.md` (full panel). Do not edit the
   > file yet—audit and propose inclusive reductions first.
-
-## Limitations
-
-> [!IMPORTANT]
-> **`learner-lens` is not a substitute for testing with real learners, real assistive-technology users, or classroom observation.** Simulated personas cannot reproduce the lived accessibility barriers, emotional responses, or unexpected workarounds of actual students.
-
-What `learner-lens` *is*: a fast, structured, evidence-grounded pre-flight
-walkthrough that catches layout cutoffs, cognitive load walls, inconsistent
-terminology, and safety traps before students hit them—so scarce time with real
-learners goes toward deeper instructional questions rather than preventable
-friction.
 
 ## Repository layout
 
