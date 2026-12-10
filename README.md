@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/learner-lens-icon.png" alt="Learner Lens mascot — a friendly magnifying glass holding an open book" width="200">
+</p>
+
 # Learner Lens
 
 An open, harness-agnostic Agent Skill for auditing interactive educational
@@ -144,6 +148,8 @@ real learners, real screen-reader users, or classroom observation.
 ```text
 learner-lens/
 ├── SKILL.md                      # Skill entry point, workflow, modes, output contract
+├── assets/
+│   └── learner-lens-icon.png     # Repository icon
 ├── references/
 │   ├── personas.md               # Six orthogonal student personas + panel & context rules
 │   ├── heuristics.md             # Six heuristic families, Reduce-Before-Add ladder, Rigor Veto
