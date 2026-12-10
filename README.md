@@ -19,10 +19,16 @@ distinct perspectives that arguably require equal consideration:
   oddly by reading [David Graeber](https://en.wikipedia.org/wiki/David_Graeber),
   it's also something I have strong opinions on but the consensus on this as a
   measurement largely arises from the work of Sweller et al. (1998; cf. Paas,
-  1992). There is a whole rich history of approaches to pedagogy that I think
-  are critical in this era, with our challenges as educators and learners, being
-  a part of this era I will leave further discussion of that to the reader and
-  their agents.
+  1992).
+
+There is a whole rich history of these approaches to pedagogy that I think are
+critical in this era. Especially with our current challenges as educators and
+learners often in asynchronous environments.
+
+When it comes to the utility of these approaches, also being a part of this
+era, I will leave further exploration of these approaches that inspired the
+need for this skill to the readers and their increasingly central agentic
+assistants.
 
 Surface readability formulas such as Flesch-Kincaid (Kincaid et al., 1975)
 penalize authentic multisyllabic disciplinary vocabulary while missing discourse
