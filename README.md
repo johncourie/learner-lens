@@ -55,6 +55,73 @@ friction.
 
 ## The six assessing student personas
 
+All six personas share the **exact same underlying robot**—deliberately separating *who a learner is* from *which situated constraint and epistemic stance is active in the moment*, since any real student moves across multiple lenses in a single week.
+
+<table>
+  <tr>
+    <td width="152" align="center" valign="middle">
+      <img src="assets/mascots/01-tuesday-night-returner.png" alt="Shared Learner Lens robot holding a terracotta mug and an open bookmarked notebook beside a warm brass desk lamp" width="136">
+    </td>
+    <td valign="middle">
+      <strong>1. Tuesday-Night Returner</strong> <em>(Core — Fast Pass)</em><br>
+      An experienced working adult studying at 8:30 PM on a 13-inch laptop in focused 45-to-60-minute weekly blocks, arriving cold without a manual. They look for the core question first, expect clear cause-and-effect sightlines, and need the workspace to remember where they stopped next Tuesday.
+      <blockquote>“I only have an hour tonight, and I’m happy to wrestle with the hard ideas once I’m oriented—just don’t drop me back onto a wall of twenty identical settings and make me spend fifteen minutes figuring out what I changed last week and where I left off.”</blockquote>
+    </td>
+  </tr>
+  <tr>
+    <td width="152" align="center" valign="middle">
+      <img src="assets/mascots/02-cross-domain-eal-translator.png" alt="Shared Learner Lens robot holding two distinct color- and pattern-coded study cards bridged by a golden bidirectional arch arrow" width="136">
+    </td>
+    <td valign="middle">
+      <strong>2. Cross-Domain / EAL Translator</strong> <em>(Full Panel)</em><br>
+      An analytically disciplined learner studying in an additional language or bridging in from an adjacent practical or clinical field alongside a personal glossary. They track terminology across headings, labels, charts, and error banners—wanting authentic disciplinary vocabulary preserved, defined locally, and named consistently everywhere.
+      <blockquote>“Don’t simplify away the exact term—I want to master the real vocabulary. Just define it where it first appears, keep the same name on the button as on the chart, and tell me plainly what the error means.”</blockquote>
+    </td>
+  </tr>
+  <tr>
+    <td width="152" align="center" valign="middle">
+      <img src="assets/mascots/03-keyboard-zoom-navigator.png" alt="Shared Learner Lens robot pressing a tactile arrow keycap cluster while holding a golden dashed focus-ring frame around distinct geometric shapes" width="136">
+    </td>
+    <td valign="middle">
+      <strong>3. Keyboard / Zoom / Low-Vision Navigator</strong> <em>(Core — Fast Pass)</em><br>
+      Navigates at 200% browser zoom, with low vision or color-vision deficiency, or exclusively through keyboard controls and assistive technology. They move methodically through tab order, focus indicators, custom widgets, non-color visual cues, and reflow—catching brittle structure that quietly hinders pointer users too.
+      <blockquote>“At 200% zoom, the sticky header takes half the viewport and slices off the primary button—and when I <code>Tab</code> down into the workspace, the focus ring disappears and skips straight past the interactive slider.”</blockquote>
+    </td>
+  </tr>
+  <tr>
+    <td width="152" align="center" valign="middle">
+      <img src="assets/mascots/04-cautious-explorer.png" alt="Shared Learner Lens robot hovering one hand deliberately above a terracotta button while holding up a golden counter-clockwise undo arrow" width="136">
+    </td>
+    <td valign="middle">
+      <strong>4. Cautious / Low-Trust Explorer</strong> <em>(Full Panel)</em><br>
+      A conscientious learner who reads instructions carefully, inspects downstream tabs before committing, and treats ambiguous controls as possible grade, submission, or data-loss traps. They never ask for lowered academic standards—only honest rules of engagement and visible reversibility so they can take real intellectual risks.
+      <blockquote>“That button just says ‘Check Solution,’ and the next tab already reads ‘Ready’ even though I haven’t saved anything—if I click this now, does it lock my attempt or reveal the answer key, and can I start fresh if I’m only testing an idea?”</blockquote>
+    </td>
+  </tr>
+  <tr>
+    <td width="152" align="center" valign="middle">
+      <img src="assets/mascots/05-split-screen-skimmer.png" alt="Shared Learner Lens robot holding a horizontal split-screen tablet beside a cream-faced stopwatch showing a 15-minute quarter wedge" width="136">
+    </td>
+    <td valign="middle">
+      <strong>5. 15-Minute Split-Screen Skimmer</strong> <em>(Full Panel)</em><br>
+      A time-constrained adult working in short 15-minute pockets on a tablet or narrow <code>600–820px</code> split-screen window beside notes or an LMS, scanning structure in the first five seconds. They surface wrapped sticky headers, intro prose walls, sliced visuals, and fragile state that drops work on a quick refresh.
+      <blockquote>“I’ve got fifteen minutes and half my screen is my notes—your sticky header wrapped onto three rows, an intro paragraph ate the rest of the fold, and the actual tool is sliced in half before I can even find the button to start.”</blockquote>
+    </td>
+  </tr>
+  <tr>
+    <td width="152" align="center" valign="middle">
+      <img src="assets/mascots/06-capable-skeptic.png" alt="Shared Learner Lens robot with one subtly arched eyebrow using golden precision calipers to measure a plotted scientific curve card" width="136">
+    </td>
+    <td valign="middle">
+      <strong>6. Capable Skeptic</strong> <em>(Core — Fast Pass · Rigor Guardrail)</em><br>
+      An experienced practitioner, domain-adjacent career-switcher, or mastery-driven learner who probes edge cases, model limits, and underlying assumptions from the first click. Holding the <strong>Rigor Veto</strong> in every audit, they welcome cleaner defaults whenever authentic depth and non-linear iteration remain one click away.
+      <blockquote>“I’m fine with a cleaner default view, as long as you didn’t quietly delete the parameters or lock me inside a four-step wizard just to rerun a boundary case. Show me the model’s assumptions—tuck the advanced controls behind one click if you want, don’t pretend they aren’t there.”</blockquote>
+    </td>
+  </tr>
+</table>
+
+<p align="right"><a href="#install"><strong>Skip to Install ↓</strong></a></p>
+
 Every persona is a **situated constraint profile**, never a demographic
 stereotype. Each represents an intelligent, motivated learner under a distinct
 real-world pressure that surfaces a different class of UX or pedagogical
@@ -183,7 +250,8 @@ learner-lens/
 ├── SKILL.md                      # Skill entry point, workflow, modes, output contract
 ├── assets/
 │   ├── learner-lens-icon.png     # Repository icon
-│   └── ux-theorist.jpg           # Limitations illustration
+│   ├── ux-theorist.jpg           # Limitations illustration
+│   └── mascots/                  # Six shared-substrate persona robot mascots (PNG)
 ├── references/
 │   ├── personas.md               # Six orthogonal student personas + panel & context rules
 │   ├── heuristics.md             # Six heuristic families, Reduce-Before-Add ladder, Rigor Veto
