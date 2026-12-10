@@ -310,6 +310,11 @@ at **Notre Dame of Maryland University** for the faculty scholarship time that
 supported this work. The skill itself is general-purpose and carries no
 institutional content, proprietary rubrics, or platform dependencies.
 
+Co-developed with [**Google Antigravity**](https://antigravity.google/) (skill
+architecture, citation verification, documentation, and inclusive mascot art
+direction, with illustrations generated via Gemini Nano Banana 2.1) under human
+editorial direction by John Courie.
+
 ## License
 
 MIT ([`LICENSE`](LICENSE)). Copyright (c) 2026 John Courie.
